@@ -15,10 +15,10 @@ Everything runs locally in the browser: add an expense, watch the category bar m
 ## Run it
 
 ```sh
-deno run -A serve.ts
+node serve.ts
 ```
 
-Then open http://localhost:8000 in your browser.
+Then open http://localhost:8080 in your browser.
 
 ## Play code
 
