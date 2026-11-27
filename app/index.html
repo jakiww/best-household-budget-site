@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger — Household Budget Planner</title>
+<meta name="description" content="HomeLedger is a household budget planner that runs entirely in your browser: plan the month, log spending, track savings goals and check the 50/30/20 rule.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">$</span>
+      <span class="brand-name">HomeLedger</span>
+      <span class="brand-tag">Household budget planner</span>
+    </a>
+    <nav class="site-nav" aria-label="Sections">
+      <a data-route="" href="#/">Dashboard</a>
+      <a data-route="planner" href="#/planner">Planner</a>
+      <a data-route="expenses" href="#/expenses">Expenses</a>
+      <a data-route="goals" href="#/goals">Savings goals</a>
+      <a data-route="guide" href="#/guide">50/30/20 guide</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="wrap"></main>
+<footer class="site-foot">
+  <div class="wrap">
+    <p><strong>HomeLedger</strong> keeps every figure in your own browser. Nothing is uploaded, nothing is tracked — close the tab and your plan is still here next time on this device.</p>
+    <p class="foot-note">Demo figures included so you can try every tool at once. Change any number and the whole month recalculates live.</p>
+  </div>
+</footer>
+</body>
+</html>
